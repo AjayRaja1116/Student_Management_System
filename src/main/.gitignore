@@ -1,0 +1,11 @@
+# Database credentials
+src/main/resources/db.properties
+
+# Maven build files
+target/
+
+# VS Code settings
+.vscode/
+
+# Compiled Java files
+*.class
